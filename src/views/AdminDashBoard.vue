@@ -1,5 +1,4 @@
 <template>
-  <nav-bar />
   <div class="admin-dashboard">
     <div class="sidebar">
       <h3>Elysian Admin</h3>
@@ -10,16 +9,12 @@
         <li :class="{ active: activeTab === 'orders' }" @click="activeTab = 'orders'">
           Order Management
         </li>
-        <li :class="{ active: activeTab === 'crypto' }" @click="activeTab = 'crypto'">
-          Crypto Wallets
-        </li>
       </ul>
     </div>
 
     <div class="main-content">
       <PaymentVerification v-if="activeTab === 'payments'" />
       <OrderManagement v-if="activeTab === 'orders'" />
-      <CryptoWallets v-if="activeTab === 'crypto'" />
     </div>
   </div>
 </template>
@@ -27,13 +22,11 @@
 <script>
 import PaymentVerification from './PaymentVerification.vue'
 import OrderManagement from './OrderManagement.vue'
-import CryptoWallets from './CryptoWallets.vue'
 
 export default {
   components: {
     PaymentVerification,
     OrderManagement,
-    CryptoWallets,
   },
   data() {
     return {

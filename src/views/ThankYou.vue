@@ -1,5 +1,4 @@
 <template>
-  <nav-bar />
   <div class="thank-you-page">
     <h2>🎉 Thank You for Your Order!</h2>
     <p>Your order has been placed successfully.</p>

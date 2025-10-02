@@ -1,5 +1,4 @@
 <template>
-  <nav-bar />
   <div class="checkout-page">
     <h2>🧾 Checkout</h2>
 
@@ -179,7 +178,7 @@ export default {
 
       if (!user) {
         window.showToast('Please log in to proceed to checkout.')
-        this.$router.push('/auth')
+        this.$router.push('/login')
       }
     },
     loadCart() {

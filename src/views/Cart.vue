@@ -1,5 +1,4 @@
 <template>
-  <nav-bar />
   <div class="cart-page">
     <h2>🛒 Your Cart</h2>
 

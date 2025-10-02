@@ -1,5 +1,4 @@
 <template>
-  <nav-bar />
   <div class="invoice-page" ref="invoice">
     <h2>🧾 Invoice</h2>
     <p>

@@ -1,6 +1,6 @@
 <template>
     <div>
-<nav-bar />
+        <hero-section />
 <card />
     </div>
 </template>

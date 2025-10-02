@@ -1,6 +1,5 @@
 <template>
     <div>
-<nav-bar />
 <cloth />
     </div>
 </template>

@@ -1,5 +1,4 @@
 <template>
-  <nav-bar />
   <div class="account-page">
     <h2>👤 My Account</h2>
 
@@ -34,7 +33,7 @@ export default {
     const stored = localStorage.getItem('loggedInUser') || sessionStorage.getItem('loggedInUser')
 
     if (!stored) {
-      this.$router.push('/auth')
+      this.$router.push('/login')
       return
     }
 
